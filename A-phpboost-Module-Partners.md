@@ -1,0 +1,1 @@
+This module is a add-on for phpboost. 
